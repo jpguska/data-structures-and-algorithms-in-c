@@ -1,0 +1,4 @@
+Joao 18.5
+Maria 19.0
+Carlos 14.2
+Ana 16.8

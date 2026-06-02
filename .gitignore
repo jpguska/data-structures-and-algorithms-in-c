@@ -1,0 +1,20 @@
+# Pré-requisitos
+*.d
+
+# Arquivos compilados
+*.o
+*.out
+*.exe
+
+# Pastas de IDEs/Editores
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
